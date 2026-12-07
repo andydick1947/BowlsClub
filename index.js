@@ -122,7 +122,7 @@ div1.innerHTML=cte1;
 }
 
 function mycttee(){
-      const cte='<p class="mytxt"><br>The activities of the Club are coordinated by Gill Daniels and Jenny Young. Andy Dick undertakes the control and scoring of the Club sessions.';
+      const cte='<p class="mytxt"><br>The activities of the Club are coordinated by  Jenny Young.';
       const div=document.createElement("div");
       const mydiv=document.getElementById("mainsect");
       mydiv.appendChild(div);
@@ -154,7 +154,7 @@ function myfees1(){
       div1.innerHTML=fees1;
 }
 function myfees(){
-   const fees='<p class="mytxt">The Fees are paid annually in April. There is a Table charge for £2 per session for members and £4 for guests.</p>';
+   const fees='<p class="mytxt">The Fees are paid annually in April. There is a Table charge for £3 per session for members and £4 for guests.</p>';
       const div=document.createElement("div");
       const mydiv=document.getElementById("mainsect");
       mydiv.appendChild(div);
